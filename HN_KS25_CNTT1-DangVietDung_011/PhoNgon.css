@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #FFFFFF;
+}
+
+header {
+    background-color: #C0392B;
+    padding: 14px 0;
+}
+
+.container {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .container h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #FFFFFF;
+    letter-spacing: 2px;
+}
+
+header .container nav {
+    display: flex;
+    gap: 32px;
+}
+
+header .container a {
+    font-size: 16.1px;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+main {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 60px;
+}
+
+.first-session {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+    padding: 70px 0;
+}
+
+.intro h1 {
+    font-size: 37.7px;
+    font-weight: 700;
+    color: #2C2C2C;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.intro p {
+    font-size: 15.4px;
+    color: #4A4A4A;
+    margin-bottom: 6px;
+    line-height: 1.6;
+}
+
+.pho {
+    display: flex;
+    justify-content: center;
+}
+
+.pho img {
+    width: 475px;
+    height: 365.38px;
+    border-radius: 8px;
+}
+
+main .second-session h2 {
+    color: #C0392B;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 50px 0 35px;
+}
+
+.second-session {
+    padding-bottom: 70px;
+}
+
+.menu-items {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.food-block {
+    background-color: #FFFFFF;
+}
+
+.food-block img {
+    width: 298px;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.Mieuta {
+    background-color: #FFF9F5;
+    padding: 12px 16px;
+    text-align: center;
+    width: 298px;
+}
+
+.Mieuta p:first-child {
+    font-size: 18.7px;
+    font-weight: 600;
+    color: #2C2C2C;
+    margin-bottom: 2px;
+}
+
+.Mieuta .money {
+    color: #C0392B;
+    font-size: 19.1px;
+    font-weight: 700;
+}
+
+footer {
+    background-color: #2C2C2C;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 15.1px;
+}
